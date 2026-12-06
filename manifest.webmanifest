@@ -1,0 +1,14 @@
+{
+  "name": "Albion Ledger",
+  "short_name": "Albion Ledger",
+  "description": "Albion Online market, crafting and profit tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#14181f",
+  "theme_color": "#14181f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,2 @@
+- No music; quiet utility app
+- No SFX needed (data tool)

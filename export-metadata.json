@@ -1,0 +1,15 @@
+{
+  "name": "Albion Ledger",
+  "revisionLabel": "Add overview version tag",
+  "description": "A private Albion Online market and profit-tracking client using market data from albion-online-data.com. Players monitor market prices, track profits, and calculate crafting costs and profits for days with and without the crafting bonus.",
+  "mode": "Universal",
+  "exportDate": "2026-12-06T11:05:30.796Z",
+  "rosebudBuiltInSplash": {
+    "present": true,
+    "version": 1
+  },
+  "assetCount": 71,
+  "assetTypes": [
+    "image"
+  ]
+}

@@ -1,0 +1,5 @@
+- Style: medieval trading terminal, parchment panels on dark leather/wood backdrop
+- Palette: deep brown #1c140d, parchment #e9dcc0, gold #c9a24a, profit green #4f8a3c, loss red #a3392b
+- Fonts: Cinzel Decorative (display), Alegreya (body)
+- UI: tabbed header, gold-bordered cards, compact data tables
+- Asset: one dark tavern-desk background texture

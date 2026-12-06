@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="heat" cx="50%" cy="85%" r="85%">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="0.3" stop-color="#ff9a3c"/>
+      <stop offset="0.65" stop-color="#e2412e"/>
+      <stop offset="1" stop-color="#5e1214"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff1b0"/>
+      <stop offset="0.5" stop-color="#ffb347" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff5a2e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="36" y="36" width="440" height="440" rx="58"/></clipPath>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#ffd27a" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="80" fill="#1a0b0b"/>
+  <rect x="36" y="36" width="440" height="440" rx="58" fill="url(#heat)"/>
+  <g clip-path="url(#tile)" fill="url(#flame)">
+    <path d="M60 480 C70 380 120 360 110 270 C150 330 170 380 160 480 Z"/>
+    <path d="M140 480 C130 360 200 320 190 190 C250 280 260 380 240 480 Z"/>
+    <path d="M230 480 C220 340 290 300 270 150 C340 260 350 380 320 480 Z"/>
+    <path d="M310 480 C310 370 360 330 350 220 C400 300 410 390 390 480 Z"/>
+    <path d="M380 480 C380 400 420 370 420 300 C450 360 460 420 460 480 Z"/>
+  </g>
+  <rect x="36" y="36" width="440" height="440" rx="58" fill="none" stroke="#ffd0a0" stroke-opacity="0.4" stroke-width="6"/>
+  <text x="256" y="362" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="300" font-weight="700" fill="#140c0c" filter="url(#glow)">A</text>
+</svg>
