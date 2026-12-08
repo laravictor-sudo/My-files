@@ -17,8 +17,7 @@ Made by **Mystic2133** (in-game name).
 
 1. Go to the **[Releases](../../releases)** page of this repository (right-hand side on GitHub).
 2. Download **`Albion-Ledger.zip`** and unzip it.
-3. Double-click **`Albion Ledger.exe`**. No install, no Node.js.
-   (Prefer a Start menu entry? Use **`Albion Ledger Setup x.x.x.exe`** instead.)
+3. Double-click **`START HERE-Albion Ledger.bat`**. No install, no Node.js.
 4. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. This appears because the app isn't code-signed. It's not a virus.
 
 That's it. You don't need Node.js or anything else.
